@@ -1,0 +1,19 @@
+# React / Node
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+pip-wheel-metadata/
+
+# Shared
+.DS_Store
+.vscode/   
