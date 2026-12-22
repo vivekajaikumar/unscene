@@ -13,6 +13,7 @@ venv/
 .venv/
 *.egg-info/
 pip-wheel-metadata/
+/backend/store.db
 
 # Shared
 .DS_Store
