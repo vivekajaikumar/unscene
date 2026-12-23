@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Navbar from './components/navbar/Navbar';
 import PortraitGallery from './components/PortraitGallery';
+import ProductCard from './components/ProductCard';
 
 export default function App() {
     const [products, setProducts] = useState([]);
@@ -32,11 +33,7 @@ export default function App() {
                 {error && <p>{error}</p>}
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
                     {products.map(product => (
-                        <article key={product.id}>
-                            <img src={product.image_url} alt={product.name} className="w-full" />
-                            <h3>{product.name}</h3>
-                            <p>₹{product.price}</p>
-                        </article>
+                        <ProductCard key={product.id} product={product} />
                     ))}
                 </div>
             </main>
